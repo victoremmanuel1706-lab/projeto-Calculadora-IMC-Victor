@@ -57,7 +57,9 @@ function limparCampos(){
     altura.value = "";
     peso.value = "";
     valorIMC.textContent = "--";
-    classificacao.textContent = "Aguardando cálculo";
+
+    classificacao.textContent = "Aguardando cálculo...";
+
     mensagemErro.textContent = "";
     feedback.textContent = "";
     altura.focus();
